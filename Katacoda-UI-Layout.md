@@ -20,5 +20,5 @@
 ![](https://github.com/nitikornchumnankul/katacoda-scenarios/blob/master/assets/pictures/Katacoda%20UI%20Layout/visualise%20environment%20tab.png)
 
 
-### vscode terminal split
+### [vscode terminal split](https://katacoda.com/scenario-examples/courses/uilayouts/uilayout-vscode-terminal)
 ![](https://github.com/nitikornchumnankul/katacoda-scenarios/blob/master/assets/pictures/Katacoda%20UI%20Layout/vscode-terminal-split.png)
