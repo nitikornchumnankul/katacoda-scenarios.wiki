@@ -16,7 +16,7 @@
 ### [uilayout and ui setting](https://katacoda.com/scenario-examples/courses/uilayouts/uilayout-editor-terminal)
 ![](https://github.com/nitikornchumnankul/katacoda-scenarios/blob/master/assets/pictures/Katacoda%20UI%20Layout/uilayou%20and%20uisettings.png)
 
-### visualise environment tab
+### [visualise environment tab](https://katacoda.com/scenario-examples/courses/uilayouts/visualise-docker)
 ![](https://github.com/nitikornchumnankul/katacoda-scenarios/blob/master/assets/pictures/Katacoda%20UI%20Layout/visualise%20environment%20tab.png)
 
 
